@@ -4,7 +4,7 @@
 **Dosen Pengampu:** Dr. Ferry Astika Saputra, ST, M.Sc
 **Disusun Oleh:**
 - Eka Danis Saputri (NRP. 3123600036)
-**Program Studi:** D4 Lanjut Jenjang Teknik Informatika
+**Program Studi:** D4 Teknik Informatika
 **Institusi:** Politeknik Elektronika Negeri Surabaya (2026)
 
 ---

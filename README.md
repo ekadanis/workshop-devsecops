@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Politeknik Elektronika Negeri Surabaya (PENS)</strong><br>
-  D4 Lanjut Jenjang Teknik Informatika<br>
+  D4 Teknik Informatika<br>
   Disusun oleh: Eka Danis Saputri (NRP. 3123600036)
 </p>
 
